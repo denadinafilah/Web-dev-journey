@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Consultant — Katalog Riset, Dokumen & Karier</title>
+  <meta name="description" content="Sweet Consultant — Nulis Tenang, Lulus Pelan-pelan Tapi Nyampe. Layanan riset, olah data, revisi, formatting, karier, dan desain." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/css/style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>Sweet Consultant</strong>
+          <small>Sweet Help for Your Journey</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#alur">Alur</a>
+        <a href="#etika">Etika</a>
+        <a href="#kontak" class="btn btn-sm btn-primary">Konsultasi WA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill">Konsultasi Fleksibel</span>
+          <h1>Nulis Tenang, Lulus Pelan-pelan Tapi Nyampe.</h1>
+          <p class="hero-lead">
+            Pendampingan terarah untuk riset, olah data, penyusunan dokumen akademik, persiapan karier, hingga desain presentasi—dengan harga transparan dan diskusi langsung via WhatsApp CP.
+          </p>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn btn-primary">Lihat Katalog Layanan</a>
+            <button type="button" id="openQuickConsultBtn" class="btn btn-secondary">Mulai Konsultasi</button>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>Pengerjaan Normal</strong>
+              <span>8–12 hari (tersedia opsi Inrush)</span>
+            </div>
+            <div>
+              <strong>Komitmen Awal</strong>
+              <span>Wajib DP 50% setelah deal</span>
+            </div>
+            <div>
+              <strong>Kerahasiaan</strong>
+              <span>Berkas & data aman terjaga</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Ringkasan Layanan Utama">
+          <div class="hero-card-tag">Seri Unggulan</div>
+          <h2>Dari Skripsi & Olah Data sampai CV & Desain</h2>
+          <p>Pilih kategori layanan di katalog, sesuaikan kebutuhan atau tenggat waktu, lalu kirim ringkasan ke CP untuk konfirmasi <em>scope</em> dan harga.</p>
+          <ul class="mini-list">
+            <li><strong>Riset & Data:</strong> SweetThesis, SweetData, SweetRevision, SweetFormat</li>
+            <li><strong>Karier:</strong> SweetCareer, SweetTalent, Career Bundle</li>
+            <li><strong>Desain:</strong> SweetDesign (PPT, Poster/Flyer/Infografis, Canva)</li>
+          </ul>
+          <a href="#katalog" class="text-link">Jelajahi semua paket →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="katalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Katalog Jasa</span>
+            <h2>Pilih Layanan Sesuai Kebutuhan</h2>
+          </div>
+          <p class="section-desc">
+            Harga dapat disesuaikan dengan kompleksitas, jumlah variabel/halaman, atau urgensi waktu. Klik <strong>Konsultasi Paket</strong> untuk menyusun pesan WA otomatis.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter Kategori Layanan">
+          <button type="button" class="filter-btn active" data-filter="all">Semua Seri</button>
+          <button type="button" class="filter-btn" data-filter="riset">Riset & Akademik</button>
+          <button type="button" class="filter-btn" data-filter="karier">Karier & CV</button>
+          <button type="button" class="filter-btn" data-filter="desain">Desain & Presentasi</button>
+        </div>
+
+        <!-- Dynamic Series Grid -->
+        <div id="catalogGrid" class="catalog-grid" aria-live="polite"></div>
+
+        <!-- Additional Time & Pace Note -->
+        <div id="paceNote" class="info-banner"></div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="alur" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Alur Kerja</span>
+            <h2>Simpel, Terarah, dan Transparan</h2>
+          </div>
+          <p class="section-desc">Setiap order diproses setelah kesepakatan ruang lingkup, estimasi waktu, dan DP.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Pilih Paket & Isi Brief</h3>
+            <p>Tentukan layanan atau paket yang kamu butuhkan, catat target <em>deadline</em> serta detail singkat kebutuhanmu.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Diskusi & Deal di WA CP</h3>
+            <p>Terhubung dengan admin/CP untuk memastikan <em>scope</em>, penyesuaian harga bila diperlukan, dan jadwal pengerjaan.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>DP 50% & Eksekusi Talent</h3>
+            <p>Setelah DP 50% terkonfirmasi, <em>talent</em> mulai mengerjakan sesuai kesepakatan awal dan kuota revisi paket.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>Revisi & Serah Terima</h3>
+            <p>Lakukan revisi sesuai ketentuan paket hingga file final siap digunakan atau diunggah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ethics & Rules -->
+    <section id="etika" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Etika Sweet Riset & Layanan</span>
+            <h2>Prinsip Kerja yang Kami Pegang</h2>
+          </div>
+          <p class="section-desc">Kami menjaga kualitas pendampingan yang jujur, aman, dan sesuai kesepakatan awal.</p>
+        </div>
+
+        <div id="ethicsGrid" class="ethics-grid"></div>
+      </div>
+    </section>
+
+    <!-- Consultation / Contact Section -->
+    <section id="kontak" class="section section-alt">
+      <div class="container consult-grid">
+        <div class="consult-info">
+          <span class="eyebrow">Konsultasi & Pemesanan</span>
+          <h2>Siap Diskusi Lewat WhatsApp?</h2>
+          <p>
+            Isi form singkat di samping untuk merakit pesan otomatis ke CP Sweet Consultant (<strong>0813-8525-6121</strong>) agar diskusi langsung tepat sasaran.
+          </p>
+          <div class="contact-box">
+            <div>
+              <small>Contact Person (WhatsApp)</small>
+              <strong>0813-8525-6121</strong>
+            </div>
+            <div>
+              <small>Ketentuan Awal</small>
+              <strong>Wajib DP 50% setelah sepakat</strong>
+            </div>
+          </div>
+        </div>
+
+        <form id="consultForm" class="consult-form">
+          <div class="form-row">
+            <label for="clientName">Nama Kamu</label>
+            <input type="text" id="clientName" name="clientName" placeholder="Contoh: Nafi" required />
+          </div>
+
+          <div class="form-row">
+            <label for="serviceSelect">Seri / Paket Layanan</label>
+            <select id="serviceSelect" name="serviceSelect" required></select>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="clientDeadline">Target / Urgensi</label>
+              <input type="text" id="clientDeadline" name="clientDeadline" placeholder="Contoh: Normal / Inrush 3 hari / Tgl 30" />
+            </div>
+            <div>
+              <label for="clientBudget">Estimasi / Catatan Harga</label>
+              <input type="text" id="clientBudget" name="clientBudget" placeholder="Contoh: Sesuai katalog / Custom" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="clientNotes">Ringkasan Kebutuhan</label>
+            <textarea id="clientNotes" name="clientNotes" rows="3" placeholder="Tuliskan detail singkat (jumlah variabel, jumlah slide, fokus CV/portofolio, atau kendala revisi)..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Kirim Pesan ke WhatsApp CP</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Sweet Consultant</strong>
+        <p>Nulis Tenang, Lulus Pelan-pelan Tapi Nyampe.</p>
+      </div>
+      <div class="footer-meta">
+        <span>WA: 0813-8525-6121</span>
+        <span>•</span>
+        <span>Sweet Consultant</span>
+      </div>
+    </div>
+  </footer>
+
+    <script src="src/js/service-data.js"></script>
+    <script src="src/js/main.js"></script>
+</body>
+</html>
