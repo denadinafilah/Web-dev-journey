@@ -204,9 +204,18 @@ a {
 }
 
 /* Hero */
+
+/* Desktop Background */
 .hero {
   position: relative;
-  padding: 4rem 0 3.5rem;
+  min-height: calc(100vh - 46px);
+  min-height: calc(100svh - 46px);
+
+  display: flex;
+  align-items: center;
+
+  padding: clamp(3rem, 7vh, 5rem) 0;
+
   background-image:
     linear-gradient(
       135deg,
@@ -215,9 +224,27 @@ a {
       rgba(249, 205, 217, 0.65) 100%
     ),
     url("../assets/images/tulip.jpg");
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+/* Mobile Background */
+@media (max-width: 768px) {
+  .hero {
+    background-image:
+      linear-gradient(
+        135deg,
+        rgba(243, 245, 227, 0.72),
+        rgba(249, 205, 217, 0.65)
+      ),
+      url("../assets/images/Lilies.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
 }
 
 .hero-grid {
@@ -428,6 +455,22 @@ h2 {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+@media (max-width: 640px) {
+  /* Catalog Section Background: Soft Pink */
+  #katalog {
+    background-color: #f3ccdd;
+    background-image: linear-gradient(
+      180deg,
+      rgba(244, 185, 210, 0.611) 0%,
+      rgba(255, 255, 255, 0.45) 50%,
+      rgba(255, 206, 222, 0.668) 100%
+    );
+    background-size: auto;
+    background-position: initial;
+    background-repeat: no-repeat;
+  }
 }
 
 .catalog-grid {
@@ -743,6 +786,7 @@ textarea:focus {
   font-size: 0.8rem;
 }
 
+/* Footer Meta - Desktop */
 .footer-meta {
   display: flex;
   gap: 0.6rem;
@@ -777,5 +821,10 @@ textarea:focus {
   .ethics-grid,
   .two-col {
     grid-template-columns: 1fr;
+  }
+
+  /* Hide WhatsApp footer on mobile */
+  .footer-meta {
+    display: none;
   }
 }
