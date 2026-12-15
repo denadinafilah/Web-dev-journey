@@ -91,3 +91,30 @@ while (i2 < 10) {
   i2 += 0.2;
 }
 
+console.log("Strings");
+// In JavaScript, the textual data is stored as strings. There is no separate type for a single character.
+
+//1. quotes
+let single = 'single-quoted';
+let double = "double-quoted";
+let backticks = `backticks`; //advantage of using backticks is that they allow a string to span multiple lines
+
+//example of a multi-line string using backticks
+let guestList1 = `Guests:
+ * John
+ * Pete
+ * Mary
+`;
+// a list of guests, multiple lines 
+console.log(guestList1); 
+
+//strings with single and double quotes by using a so-called “newline character”, written as \n, which denotes a line break
+let guestList2 = "Guests:\n * John\n * Pete\n * Mary";
+console.log(guestList2); // a multiline list of guests, same as above
+
+console.log( 'I\'m the Walrus!' ); // I'm the Walrus!
+console.log( `The backslash: \\` ); // The backslash: \
+
+//String length
+
+
